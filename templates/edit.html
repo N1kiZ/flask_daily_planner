@@ -1,0 +1,22 @@
+
+<!doctype html>
+<html>
+<head><title>Редактировать</title></head>
+<body>
+<h1>Редактирование</h1>
+<form method="post">
+Название:<br>
+<input type="text" name="title" value="{{ entry.title }}"><br>
+Описание:<br>
+<textarea name="description">{{ entry.description }}</textarea><br>
+Приоритет:<br>
+<select name="priority">
+<option {% if entry.priority=='Низкий' %}selected{% endif %}>Низкий</option>
+<option {% if entry.priority=='Средний' %}selected{% endif %}>Средний</option>
+<option {% if entry.priority=='Высокий' %}selected{% endif %}>Высокий</option>
+</select><br><br>
+<button type="submit">Сохранить</button>
+</form>
+<a href="/">Назад</a>
+</body>
+</html>
